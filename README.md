@@ -1,16 +1,73 @@
-# React + Vite
+# 🧼 Sparkle – Cleaning Service Booking Tracker
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Internal booking management system for a cleaning company.  
+Built with **React + Vite (JavaScript)**.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## ✨ Features
 
-## React Compiler
+- Create, edit, and delete bookings
+- Manage customer records
+- View booking status
+- Basic dashboard overview
+- Modular component structure
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 🛠 Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- React (Hooks)
+- Vite
+- JavaScript (ES6)
+- CSS
+- Optional: Supabase (DB integration)
+
+---
+
+## 📦 Project Setup
+
+### 1️⃣ Install Node.js
+
+Make sure Node.js is installed:
+
+```bash
+node -v
+npm -v
+```
+If not installed, download from:
+https://nodejs.org/
+
+
+### 2️⃣ Install Dependencies
+```bash
+npm install
+```
+### 3️⃣ Run Development Server
+```bash
+npm run dev
+```
+## Project Structure
+src/<br>
+├── components/   # Reusable UI components<br>
+├── pages/        # Page-level views<br>
+├── data/         # Mock data<br>
+├── lib/          # External services (Supabase)<br>
+├── App.jsx       # App controller<br>
+└── main.jsx      # Entry point<br>
+
+
+## 🗄 Supabase (Optional)
+
+To connect a database:
+```bash
+npm install @supabase/supabase-js
+Add your credentials in:
+src/lib/supabaseClient.js
+```
+
+Replace:
+```bash
+const supabaseUrl = "YOUR_URL";
+const supabaseKey = "YOUR_PUBLIC_ANON_KEY";
+```
