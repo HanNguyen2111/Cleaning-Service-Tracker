@@ -56,6 +56,12 @@ src/<br>
 ├── App.jsx       # App controller<br>
 └── main.jsx      # Entry point<br>
 
+## Material UI Installation (if has error with icons)
+
+Run this in terminal
+```bash
+npm install @mui/icons-material @mui/material @emotion/styled @emotion/react
+```
 
 ## 🗄 Supabase (Optional)
 
