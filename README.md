@@ -1,16 +1,69 @@
-# React + Vite
+🧼 Sparkle – Cleaning Service Booking Tracker
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Internal booking management system for a cleaning company.
+Built with React + Vite (JavaScript).
 
-Currently, two official plugins are available:
+✨ Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Create, edit, and delete bookings
 
-## React Compiler
+Manage customer records
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+View booking status
 
-## Expanding the ESLint configuration
+Basic dashboard overview
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Modular component structure
+
+🛠 Tech Stack
+
+React (Hooks)
+
+Vite
+
+JavaScript (ES6)
+
+CSS
+
+Optional: Supabase (DB integration)
+
+📦 Project Setup
+1️⃣ Install Node.js
+
+Make sure Node.js is installed:
+
+node -v
+npm -v
+
+Download from https://nodejs.org
+ if needed.
+
+2️⃣ Install Dependencies
+npm install
+3️⃣ Run Development Server
+npm run dev
+
+Open the local URL shown in the terminal (usually http://localhost:5173).
+
+📁 Project Structure
+src/
+├── components/   # Reusable UI components
+├── pages/        # Page-level views
+├── data/         # Mock data
+├── lib/          # External services (Supabase)
+├── App.jsx       # App controller
+└── main.jsx      # Entry point
+📜 Available Scripts
+Command	Purpose
+npm run dev	Start dev server
+npm run build	Production build
+npm run preview	Preview build
+🗄 Supabase (Optional)
+
+To connect a database:
+
+npm install @supabase/supabase-js
+
+Add your credentials in:
+
+src/lib/supabaseClient.js

@@ -1,42 +1,60 @@
-#root {
-  max-width: 1280px;
-  margin: 0 auto;
-  padding: 2rem;
-  text-align: center;
+.App {
+    width: 100vw;
+    height: 100vh;
+ 
 }
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    background-color: #fdf7e6;
+}
+.sidebar-header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+.sidebar {
+    width: 250px;
+    height: 100vh;
+    background-color: #1a1d2e;
+    position:fixed 
+}
+.sidebar-list{
+    height: auto;
+    width: 100%;
+    padding: 0;
+}
+.sidebar-list .row {
+    width: auto;
+    height: 60px;
+    list-style-type: none;
+    display: flex;
+    flex-direction: row;
+    margin: 0;
+    align-items: center;
+    color: white;
+    cursor: pointer;
+    
+}
+.row .sidebar-icon {
 
-.logo {
-  height: 6em;
-  padding: 1.5em;
-  will-change: filter;
-  transition: filter 300ms;
+    flex: 30%;
+    display: grid;
+    place-items: center;
 }
-.logo:hover {
-  filter: drop-shadow(0 0 2em #646cffaa);
+.row .sidebar-title {
+    flex: 70%;
 }
-.logo.react:hover {
-  filter: drop-shadow(0 0 2em #61dafbaa);
+.row:hover {
+    background-color: #1A202C;
 }
-
-@keyframes logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+#active {
+    background-color: rgba(201,168,76,0.1);
 }
-
-@media (prefers-reduced-motion: no-preference) {
-  a:nth-of-type(2) .logo {
-    animation: logo-spin infinite 20s linear;
-  }
-}
-
-.card {
-  padding: 2em;
-}
-
-.read-the-docs {
-  color: #888;
+.sidebar-icon .active {
+    color: #C9A84C;
 }
